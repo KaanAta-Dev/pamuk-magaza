@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Tişört",
+    "category": "tisort",
+    "categoryName": "Tişört",
+    "price": 449.9,
+    "oldPrice": null,
+    "color": "Beyaz",
+    "image": "images/urun-1.webp",
+    "imageAlt": "Krem zemin üzerinde katlanmış beyaz pamuklu tişört",
+    "description": "Gardırobun vazgeçilmezi. Yumuşak dokulu, nefes alan kumaşıyla her gün giyebileceğin sade bir tişört.",
+    "details": [
+      "%100 pamuk",
+      "180 g/m² kumaş",
+      "Normal kesim",
+      "Bisiklet yaka"
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "isNew": false
+  },
+  {
+    "id": 2,
+    "name": "Basic Tişört",
+    "category": "tisort",
+    "categoryName": "Tişört",
+    "price": 449.9,
+    "oldPrice": null,
+    "color": "Siyah",
+    "image": "images/urun-2.webp",
+    "imageAlt": "Krem zemin üzerinde katlanmış siyah pamuklu tişört",
+    "description": "Solmaya dayanıklı boyasıyla yıkandıkça rengini koruyan, her kombine uyan siyah tişört.",
+    "details": [
+      "%100 pamuk",
+      "180 g/m² kumaş",
+      "Normal kesim",
+      "Bisiklet yaka"
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "isNew": false
+  },
+  {
+    "id": 3,
+    "name": "Oversize Tişört",
+    "category": "tisort",
+    "categoryName": "Tişört",
+    "price": 549.9,
+    "oldPrice": 649.9,
+    "color": "Haki",
+    "image": "images/urun-3.webp",
+    "imageAlt": "Krem zemin üzerinde katlanmış haki renkli oversize tişört",
+    "description": "Düşük omuzlu, bol kesimli tişört. Kalın kumaşı sayesinde formunu kaybetmez.",
+    "details": [
+      "%100 pamuk",
+      "220 g/m² kalın kumaş",
+      "Oversize kesim",
+      "Düşük omuz"
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "isNew": false
+  },
+  {
+    "id": 4,
+    "name": "Cep Detaylı Tişört",
+    "category": "tisort",
+    "categoryName": "Tişört",
+    "price": 499.9,
+    "oldPrice": null,
+    "color": "Lacivert",
+    "image": "images/urun-4.webp",
+    "imageAlt": "Krem zemin üzerinde göğüs cebi olan katlanmış lacivert tişört",
+    "description": "Göğüsteki küçük cep detayıyla sade ama sıradan olmayan bir tişört.",
+    "details": ["%100 pamuk", "180 g/m² kumaş", "Normal kesim", "Göğüs cebi"],
+    "sizes": ["S", "M", "L", "XL"],
+    "isNew": true
+  },
+  {
+    "id": 5,
+    "name": "Bisiklet Yaka Sweatshirt",
+    "category": "sweatshirt",
+    "categoryName": "Sweatshirt",
+    "price": 899.9,
+    "oldPrice": null,
+    "color": "Gri melanj",
+    "image": "images/urun-5.webp",
+    "imageAlt": "Krem zemin üzerinde katlanmış gri melanj sweatshirt",
+    "description": "İçi şardonlu, yumuşacık bir sweatshirt. Serin akşamların en rahat parçası.",
+    "details": [
+      "%80 pamuk, %20 polyester",
+      "İçi şardonlu",
+      "Normal kesim",
+      "Ribanalı bilek ve etek"
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "isNew": false
+  },
+  {
+    "id": 6,
+    "name": "Kapüşonlu Sweatshirt",
+    "category": "sweatshirt",
+    "categoryName": "Sweatshirt",
+    "price": 1099.9,
+    "oldPrice": 1299.9,
+    "color": "Bej",
+    "image": "images/urun-6.webp",
+    "imageAlt": "Krem zemin üzerinde katlanmış kapüşonlu bej sweatshirt",
+    "description": "Kanguru cepli, ayarlanabilir kapüşonlu bir sweatshirt. Hem şehirde hem hafta sonu kaçamaklarında.",
+    "details": [
+      "%80 pamuk, %20 polyester",
+      "İçi şardonlu",
+      "Kanguru cep",
+      "Bağcıklı kapüşon"
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "isNew": false
+  },
+  {
+    "id": 7,
+    "name": "Yarım Fermuarlı Sweatshirt",
+    "category": "sweatshirt",
+    "categoryName": "Sweatshirt",
+    "price": 1049.9,
+    "oldPrice": null,
+    "color": "Bordo",
+    "image": "images/urun-7.webp",
+    "imageAlt": "Krem zemin üzerinde katlanmış yarım fermuarlı bordo sweatshirt",
+    "description": "Dik yakası ve yarım fermuarıyla klasik bir parçaya modern bir yorum.",
+    "details": [
+      "%80 pamuk, %20 polyester",
+      "Metal fermuar",
+      "Dik yaka",
+      "Normal kesim"
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "isNew": true
+  },
+  {
+    "id": 8,
+    "name": "Beyzbol Şapkası",
+    "category": "sapka",
+    "categoryName": "Şapka",
+    "price": 349.9,
+    "oldPrice": null,
+    "color": "Siyah",
+    "image": "images/urun-8.webp",
+    "imageAlt": "Krem zemin üzerinde duran düz siyah beyzbol şapkası",
+    "description": "Arkasındaki tokayla her başa uyum sağlayan, sade bir beyzbol şapkası.",
+    "details": ["%100 pamuk", "Ayarlanabilir metal toka", "Kavisli siper"],
+    "sizes": ["Standart"],
+    "isNew": false
+  },
+  {
+    "id": 9,
+    "name": "Bere",
+    "category": "sapka",
+    "categoryName": "Şapka",
+    "price": 299.9,
+    "oldPrice": null,
+    "color": "Kiremit",
+    "image": "images/urun-9.webp",
+    "imageAlt": "Krem zemin üzerinde duran kiremit rengi örgü bere",
+    "description": "Kıvrılabilir kenarlı, sıcak tutan yumuşak örgü bere.",
+    "details": ["%100 pamuk örgü", "Kıvrılabilir kenar", "Tek beden"],
+    "sizes": ["Standart"],
+    "isNew": true
+  },
+  {
+    "id": 10,
+    "name": "Bez Çanta",
+    "category": "canta",
+    "categoryName": "Çanta",
+    "price": 249.9,
+    "oldPrice": null,
+    "color": "Natürel",
+    "image": "images/urun-10.webp",
+    "imageAlt": "Krem zemin üzerinde duran natürel renkli bez çanta",
+    "description": "Market alışverişinden kitap taşımaya kadar her işe yarayan, uzun saplı bez çanta.",
+    "details": ["%100 pamuk kanvas", "38 × 42 cm", "Uzun sap"],
+    "sizes": ["Standart"],
+    "isNew": false
+  },
+  {
+    "id": 11,
+    "name": "Büyük Bez Çanta",
+    "category": "canta",
+    "categoryName": "Çanta",
+    "price": 299.9,
+    "oldPrice": 349.9,
+    "color": "Siyah",
+    "image": "images/urun-11.webp",
+    "imageAlt": "Krem zemin üzerinde duran büyük boy siyah bez çanta",
+    "description": "Geniş tabanı ve iç cebiyle günlük eşyalarının hepsini taşıyabileceğin büyük bir çanta.",
+    "details": [
+      "%100 pamuk kanvas",
+      "45 × 40 × 12 cm",
+      "İç cep",
+      "Çıtçıtlı kapanış"
+    ],
+    "sizes": ["Standart"],
+    "isNew": false
+  },
+  {
+    "id": 12,
+    "name": "Kanvas Sırt Çantası",
+    "category": "canta",
+    "categoryName": "Çanta",
+    "price": 749.9,
+    "oldPrice": null,
+    "color": "Haki",
+    "image": "images/urun-12.webp",
+    "imageAlt": "Krem zemin üzerinde duran haki renkli kanvas sırt çantası",
+    "description": "Dizüstü bilgisayar bölmeli, dayanıklı kanvastan sırt çantası.",
+    "details": [
+      "Kalın pamuk kanvas",
+      "15,6 inç dizüstü bölmesi",
+      "Ayarlanabilir askılar",
+      "20 litre"
+    ],
+    "sizes": ["Standart"],
+    "isNew": false
+  }
+]
