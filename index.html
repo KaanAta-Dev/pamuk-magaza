@@ -18,6 +18,9 @@
       href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👕</text></svg>"
     />
     <title>Pamuk | Sade ve Rahat Basic Giyim</title>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
     <link rel="stylesheet" href="css/base.css" />
     <link rel="stylesheet" href="css/layout.css" />
     <link rel="stylesheet" href="css/components.css" />
@@ -26,7 +29,7 @@
     <script src="js/home.js" type="module"></script>
   </head>
   <body>
-    <a href="#ana-icerik" class="skip-link">İçeriği atla</a>
+    <a href="#ana-icerik" class="skip-link">İçeriğe atla</a>
     <header class="site-header">
       <div class="container site-header__inner">
         <a href="index.html" class="logo">Pamuk</a>
@@ -35,35 +38,35 @@
           <span class="cart-toggle__count">0</span>
         </button>
       </div>
-      <main id="ana-icerik">
-        <section class="hero">
-          <div class="container">
-            <h1>Her gün giymek isteyeceğin parçalar</h1>
-            <p class="hero__text">
-              Yüzde yüz pamuk, sade kesim, dayanıklı dikiş. 750 ₺ ve üzeri
-              siparişlerde kargo ücretsiz
-            </p>
-          </div>
-        </section>
-        <section class="shop" aria-labelledby="shop-title">
-          <div class="container">
-            <h2 id="shop-title">Ürünler</h2>
-            <p class="status" aria-live="polite">ürünler yükleniyor...</p>
-            <div class="product-grid"></div>
-          </div>
-        </section>
-        <noscript>
-          <p>
-            Ürünleri görmek ve sepeti kullanmak için tarayıcınızda JavaScript'in
-            açık olması gerekiyor
-          </p>
-        </noscript>
-      </main>
-      <footer class="site-footer">
-        <div class="container">
-          © 2026 Pamuk · Bu site bir front-end projesidir, gerçek satış yapılmaz
-        </div>
-      </footer>
     </header>
+    <main id="ana-icerik">
+      <section class="hero">
+        <div class="container">
+          <h1>Her gün giymek isteyeceğin parçalar</h1>
+          <p class="hero__text">
+            Yüzde yüz pamuk, sade kesim, dayanıklı dikiş. 750 ₺ ve üzeri
+            siparişlerde kargo ücretsiz.
+          </p>
+        </div>
+      </section>
+      <section class="shop" aria-labelledby="shop-title">
+        <div class="container">
+          <h2 id="shop-title">Ürünler</h2>
+          <p class="status" aria-live="polite">Ürünler yükleniyor...</p>
+          <div class="product-grid"></div>
+        </div>
+      </section>
+      <noscript>
+        <p>
+          Ürünleri görmek ve sepeti kullanmak için tarayıcınızda JavaScript'in
+          açık olması gerekiyor.
+        </p>
+      </noscript>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        © 2026 Pamuk · Bu site bir front-end projesidir, gerçek satış yapılmaz.
+      </div>
+    </footer>
   </body>
 </html>
