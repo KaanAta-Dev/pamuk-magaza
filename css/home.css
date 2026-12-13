@@ -1,1 +1,26 @@
 /*===== Ana sayfa stilleri =====*/
+
+/*===== Giriş =====*/
+
+.hero {
+  background-color: var(--color-sand);
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+}
+.hero h1 {
+  max-width: 16ch;
+  margin-bottom: 1rem;
+}
+.hero__text {
+  max-width: 36rem;
+  font-size: 1.125rem;
+  color: var(--color-text-muted);
+}
+
+/*===== Ürünler bölümü =====*/
+
+.shop {
+  padding-block: 2.5rem;
+}
+.shop h2 {
+  margin-bottom: 1.5rem;
+}
