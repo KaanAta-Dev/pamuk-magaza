@@ -33,7 +33,12 @@
     <header class="site-header">
       <div class="container site-header__inner">
         <a href="index.html" class="logo">Pamuk</a>
-        <button type="button" class="cart-toggle" aria-label="Sepeti aç">
+        <button
+          type="button"
+          class="cart-toggle"
+          aria-label="Sepeti aç"
+          aria-haspopup="dialog"
+        >
           <span aria-hidden="true">🛒</span>
           <span class="cart-toggle__count">0</span>
         </button>
@@ -124,5 +129,67 @@
         © 2026 Pamuk · Bu site bir front-end projesidir, gerçek satış yapılmaz.
       </div>
     </footer>
+    <dialog class="cart-panel" aria-labelledby="cart-title">
+      <div class="cart-panel__inner">
+        <header class="cart-panel__header">
+          <h2 id="cart-title" class="cart-panel__title">Sepetim</h2>
+          <button
+            type="button"
+            class="cart-panel__close"
+            aria-label="Sepeti kapat"
+          >
+            ✕
+          </button>
+        </header>
+        <ul class="cart-list">
+          <li class="cart-item">
+            <img
+              src="images/urun-9.webp"
+              alt=""
+              class="cart-item__image"
+              width="800"
+              height="1000"
+            />
+            <div class="cart-item__info">
+              <p class="cart-item__name">Bere</p>
+              <p class="cart-item__meta">Kiremit · Standart</p>
+              <p class="cart-item__price">₺299,90</p>
+            </div>
+            <div class="quantity" role="group" aria-label="Bere adedi">
+              <button type="button" class="quantity__btn" aria-label="Azalt">
+                −
+              </button>
+              <span class="quantity__value">2</span>
+              <button type="button" class="quantity__btn" aria-label="Artır">
+                +
+              </button>
+            </div>
+          </li>
+        </ul>
+        <div class="cart-panel__footer">
+          <p class="cart-shipping">
+            Ücretsiz kargo için <strong>₺150,20</strong> daha ekleyin.
+          </p>
+          <div class="cart-shipping__bar" aria-hidden="true">
+            <span class="cart-shipping__fill" style="width: 80%"></span>
+          </div>
+          <dl class="cart-summary">
+            <div class="cart-summary__row">
+              <dt>Ara toplam</dt>
+              <dd>₺599,80</dd>
+            </div>
+            <div class="cart-summary__row">
+              <dt>Kargo</dt>
+              <dd>₺59,90</dd>
+            </div>
+            <div class="cart-summary__row cart-summary__row--total">
+              <dt>Toplam</dt>
+              <dd>₺659,70</dd>
+            </div>
+          </dl>
+          <a href="odeme.html" class="btn cart-panel__checkout">Ödemeye geç</a>
+        </div>
+      </div>
+    </dialog>
   </body>
 </html>
