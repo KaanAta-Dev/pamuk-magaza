@@ -37,6 +37,14 @@ function createPrice(product) {
   return `<span class="price">${formatPrice(product.price)}</span>${oldPrice}`;
 }
 
+function createAction(product) {
+  if (product.sizes.length > 1) {
+    return `<a class="btn product-card__add" href="urun.html?id=${product.id}">Beden seç</a>`;
+  }
+
+  return `<button type="button" class="btn product-card__add" data-id="${product.id}">Sepete ekle</button>`;
+}
+
 export function createProductCard(product) {
   return `
     <article class="product-card">
@@ -57,9 +65,7 @@ export function createProductCard(product) {
           <a href="urun.html?id=${product.id}">${product.name}</a>
         </h3>
         <p class="product-card__price">${createPrice(product)}</p>
-        <button type="button" class="btn product-card__add" data-id="${product.id}">
-          Sepete ekle
-        </button>
+                ${createAction(product)}
       </div>
     </article>
   `;
