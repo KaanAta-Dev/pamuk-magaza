@@ -52,6 +52,61 @@
       <section class="shop" aria-labelledby="shop-title">
         <div class="container">
           <h2 id="shop-title">Ürünler</h2>
+          <div class="toolbar">
+            <div
+              class="filters"
+              role="group"
+              aria-label="Kategoriye göre filtrele"
+            >
+              <button
+                class="filters__btn"
+                type="button"
+                aria-pressed="true"
+                data-category="tumu"
+              >
+                Tümü</button
+              ><button
+                class="filters__btn"
+                type="button"
+                aria-pressed="false"
+                data-category="tisort"
+              >
+                Tişört</button
+              ><button
+                class="filters__btn"
+                type="button"
+                aria-pressed="false"
+                data-category="sweatshirt"
+              >
+                Sweatshirt</button
+              ><button
+                class="filters__btn"
+                type="button"
+                aria-pressed="false"
+                data-category="sapka"
+              >
+                Şapka</button
+              ><button
+                class="filters__btn"
+                type="button"
+                aria-pressed="false"
+                data-category="canta"
+              >
+                Çanta
+              </button>
+            </div>
+            <div class="sort">
+              <label for="sort-select" class="sort__label">Sırala</label>
+              <select id="sort-select" class="sort__select">
+                <option value="onerilen">Önerilen</option>
+                <option value="fiyat-artan">Fiyat: Önce en düşük</option>
+                <option value="fiyat-azalan">Fiyat: Önce en yüksek</option>
+                <option value="indirim">En yüksek indirim</option>
+                <option value="yeni">Önce yeniler</option>
+              </select>
+            </div>
+          </div>
+          <p class="shop__count" aria-live="polite"></p>
           <p class="status" aria-live="polite">Ürünler yükleniyor...</p>
           <div class="product-grid"></div>
         </div>

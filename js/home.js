@@ -1,13 +1,42 @@
 /*===== Ana sayfa: ürünleri listeler, filtreler ve sıralar =====*/
 
 import { getProducts } from "./products.js";
-import { createProductCard } from "./ui.js";
+import { createProductCard, getDiscount } from "./ui.js";
 
 const statusEl = document.querySelector(".status");
 const gridEl = document.querySelector(".product-grid");
 
+const filtersEl = document.querySelector(".filters");
+const sortSelect = document.querySelector("#sort-select");
+const countEl = document.querySelector(".shop__count");
+
+let allProducts = [];
+const state = {
+  category: "tumu",
+  sort: "onerilen",
+};
+
+const sorters = {
+  onerilen: () => 0,
+  "fiyat-artan": (a, b) => a.price - b.price,
+  "fiyat-azalan": (a, b) => b.price - a.price,
+  indirim: (a, b) => getDiscount(b) - getDiscount(a),
+  yeni: (a, b) => Number(b.isNew) - Number(a.isNew),
+};
+
 function renderProducts(list) {
   gridEl.innerHTML = list.map(createProductCard).join("");
+}
+
+function applyFilters() {
+  const filtered = allProducts.filter(
+    (product) =>
+      state.category === "tumu" || product.category === state.category,
+  );
+  const sorted = filtered.toSorted(sorters[state.sort]);
+
+  renderProducts(sorted);
+  countEl.textContent = `${sorted.length} ürün`;
 }
 
 async function init() {
@@ -17,7 +46,8 @@ async function init() {
   try {
     const products = await getProducts();
     statusEl.textContent = "";
-    renderProducts(products);
+    allProducts = products;
+    applyFilters();
   } catch (error) {
     statusEl.textContent =
       "Ürünler yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.";
@@ -32,5 +62,22 @@ async function init() {
     console.error(error);
   }
 }
+
+filtersEl.addEventListener("click", (event) => {
+  const button = event.target.closest(".filters__btn");
+  if (!button) return;
+
+  for (const btn of filtersEl.querySelectorAll(".filters__btn")) {
+    btn.setAttribute("aria-pressed", String(btn === button));
+  }
+
+  state.category = button.dataset.category;
+  applyFilters();
+});
+
+sortSelect.addEventListener("change", () => {
+  state.sort = sortSelect.value;
+  applyFilters();
+});
 
 init();
