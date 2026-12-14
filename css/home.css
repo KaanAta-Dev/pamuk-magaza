@@ -22,5 +22,69 @@
   padding-block: 2.5rem;
 }
 .shop h2 {
-  margin-bottom: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/*===== Araç çubuğu =====*/
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+.sort {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.sort__label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.sort__select {
+  min-height: 2.5rem;
+  padding: 0 0.75rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+.shop__count {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1.25rem;
+}
+
+/*===== Kategori filtreleri =====*/
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.filters__btn {
+  min-height: 2.5rem;
+  padding: 0 1rem;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+.filters__btn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+.filters__btn[aria-pressed="true"] {
+  background-color: var(--color-text);
+  border-color: var(--color-text);
+  color: #ffffff;
 }
