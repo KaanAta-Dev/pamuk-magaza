@@ -1,7 +1,9 @@
 /*===== Sepet: ekleme, çıkarma, adet ve localStorage =====*/
 
 const STORAGE_KEY = "pamuk-sepet";
-const MAX_QUANTITY = 10;
+export const MAX_QUANTITY = 10;
+export const FREE_SHIPPING_LIMIT = 750;
+const SHIPPING_FEE = 59.9;
 
 function readCart() {
   try {
@@ -61,4 +63,24 @@ export function updateQuantity(id, size, quantity) {
 
 export function clearCart() {
   saveCart([]);
+}
+
+export function getCartLines(products) {
+  return readCart()
+    .map((entry) => {
+      const product = products.find((item) => item.id === entry.id);
+      return product ? { ...entry, product } : null;
+    })
+    .filter(Boolean);
+}
+
+export function calculateTotals(lines) {
+  const subtotal = lines.reduce(
+    (total, line) => total + line.product.price * line.quantity,
+    0,
+  );
+  const shipping =
+    subtotal === 0 || subtotal >= FREE_SHIPPING_LIMIT ? 0 : SHIPPING_FEE;
+
+  return { subtotal, shipping, total: subtotal + shipping };
 }

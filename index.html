@@ -141,50 +141,30 @@
             ✕
           </button>
         </header>
-        <ul class="cart-list">
-          <li class="cart-item">
-            <img
-              src="images/urun-9.webp"
-              alt=""
-              class="cart-item__image"
-              width="800"
-              height="1000"
-            />
-            <div class="cart-item__info">
-              <p class="cart-item__name">Bere</p>
-              <p class="cart-item__meta">Kiremit · Standart</p>
-              <p class="cart-item__price">₺299,90</p>
-            </div>
-            <div class="quantity" role="group" aria-label="Bere adedi">
-              <button type="button" class="quantity__btn" aria-label="Azalt">
-                −
-              </button>
-              <span class="quantity__value">2</span>
-              <button type="button" class="quantity__btn" aria-label="Artır">
-                +
-              </button>
-            </div>
-          </li>
-        </ul>
-        <div class="cart-panel__footer">
-          <p class="cart-shipping">
-            Ücretsiz kargo için <strong>₺150,20</strong> daha ekleyin.
-          </p>
+        <ul class="cart-list"></ul>
+        <div class="cart-empty" hidden>
+          <p>Sepetin şu an boş.</p>
+          <button type="button" class="btn cart-empty__btn">
+            Alışverişe başla
+          </button>
+        </div>
+        <div class="cart-panel__footer" hidden>
+          <p class="cart-shipping"></p>
           <div class="cart-shipping__bar" aria-hidden="true">
-            <span class="cart-shipping__fill" style="width: 80%"></span>
+            <span class="cart-shipping__fill"></span>
           </div>
           <dl class="cart-summary">
             <div class="cart-summary__row">
               <dt>Ara toplam</dt>
-              <dd>₺599,80</dd>
+              <dd class="cart-summary__subtotal"></dd>
             </div>
             <div class="cart-summary__row">
               <dt>Kargo</dt>
-              <dd>₺59,90</dd>
+              <dd class="cart-summary__shipping"></dd>
             </div>
             <div class="cart-summary__row cart-summary__row--total">
               <dt>Toplam</dt>
-              <dd>₺659,70</dd>
+              <dd class="cart-summary__total"></dd>
             </div>
           </dl>
           <a href="odeme.html" class="btn cart-panel__checkout">Ödemeye geç</a>

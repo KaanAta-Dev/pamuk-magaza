@@ -51,6 +51,9 @@ textarea {
   font: inherit;
   color: inherit;
 }
+[hidden] {
+  display: none !important;
+}
 
 /*===== Tipografi =====*/
 
