@@ -295,3 +295,21 @@ body:has(.cart-panel[open]) {
 .cart-panel__checkout {
   width: 100%;
 }
+.cart-list:empty {
+  display: none;
+}
+.cart-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem 1.5rem;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+.quantity__btn[aria-disabled="true"] {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
