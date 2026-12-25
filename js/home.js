@@ -1,7 +1,7 @@
 /*===== Ana sayfa: ürünleri listeler, filtreler ve sıralar =====*/
 
 import { getProducts } from "./products.js";
-import { createProductCard, getDiscount } from "./ui.js";
+import { createProductCard, getDiscount, showAdded } from "./ui.js";
 import { addToCart } from "./cart.js";
 
 const statusEl = document.querySelector(".status");
@@ -10,7 +10,6 @@ const gridEl = document.querySelector(".product-grid");
 const filtersEl = document.querySelector(".filters");
 const sortSelect = document.querySelector("#sort-select");
 const countEl = document.querySelector(".shop__count");
-const announcerEl = document.querySelector("#cart-announcer");
 
 let allProducts = [];
 const state = {
@@ -39,15 +38,6 @@ function applyFilters() {
 
   renderProducts(sorted);
   countEl.textContent = `${sorted.length} ürün`;
-}
-
-function showAdded(button, product) {
-  button.textContent = "Eklendi ✓";
-  announcerEl.textContent = `${product.name} sepete eklendi.`;
-
-  setTimeout(() => {
-    button.textContent = "Sepete ekle";
-  }, 1500);
 }
 
 async function init() {
