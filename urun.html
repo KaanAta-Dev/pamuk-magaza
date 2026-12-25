@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pamuk'ta ürünün tüm ayrıntıları, bedenleri ve fiyatı"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Space+Grotesk:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👕</text></svg>"
+    />
+    <title>Ürün | Pamuk</title>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/product.css" />
+    <script src="js/main.js" type="module"></script>
+    <script src="js/product.js" type="module"></script>
+  </head>
+  <body>
+    <a href="#ana-icerik" class="skip-link">İçeriğe atla</a>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="logo">Pamuk</a>
+        <button
+          type="button"
+          class="cart-toggle"
+          aria-label="Sepeti aç"
+          aria-haspopup="dialog"
+        >
+          <span aria-hidden="true">🛒</span>
+          <span class="cart-toggle__count">0</span>
+        </button>
+      </div>
+    </header>
+    <p class="sr-only" id="cart-announcer" aria-live="polite"></p>
+    <main id="ana-icerik">
+      <div class="container product-page">
+        <a href="index.html" class="back-link">← Tüm ürünler</a>
+        <p class="status" aria-live="polite">Ürün yükleniyor...</p>
+        <article class="product">
+          <div class="product__gallery">
+            <img
+              src="images/urun-3.webp"
+              alt="Krem zemin üzerinde katlanmış haki renkli oversize tişört"
+              class="product__image"
+              width="800"
+              height="1000"
+              fetchpriority="high"
+            />
+          </div>
+          <div class="product__info">
+            <p class="product__meta">Tişört · Haki</p>
+            <h1 class="product__title">Oversize Tişört</h1>
+            <p class="product__price">
+              <span class="price">₺549,90</span>
+              <del class="price price--old"
+                ><span class="sr-only">Eski fiyat:</span> ₺649,90</del
+              >
+              <span class="badge badge--sale">%15 indirim</span>
+            </p>
+            <p class="product__description">
+              Düşük omuzlu, bol kesimli tişört. Kalın kumaşı sayesinde formunu
+              kaybetmez.
+            </p>
+            <fieldset class="size-picker">
+              <legend class="size-picker__legend">Beden</legend>
+              <div class="size-picker__options">
+                <label class="size-picker__option">
+                  <input
+                    type="radio"
+                    name="size"
+                    value="S"
+                    class="size-picker__input"
+                  />
+                  <span class="size-picker__label">S</span>
+                </label>
+                <label class="size-picker__option">
+                  <input
+                    type="radio"
+                    name="size"
+                    value="M"
+                    class="size-picker__input"
+                  />
+                  <span class="size-picker__label">M</span>
+                </label>
+                <label class="size-picker__option">
+                  <input
+                    type="radio"
+                    name="size"
+                    value="L"
+                    class="size-picker__input"
+                  />
+                  <span class="size-picker__label">L</span>
+                </label>
+                <label class="size-picker__option">
+                  <input
+                    type="radio"
+                    name="size"
+                    value="XL"
+                    class="size-picker__input"
+                  />
+                  <span class="size-picker__label">XL</span>
+                </label>
+              </div>
+            </fieldset>
+            <button type="button" class="btn product__add">Sepete ekle</button>
+            <p class="product__error" aria-live="polite"></p>
+            <h2 class="product__subtitle">Ürün özellikleri</h2>
+            <ul class="product__details">
+              <li>%100 pamuk</li>
+              <li>220 g/m² kalın kumaş</li>
+              <li>Oversize kesim</li>
+              <li>Düşük omuz</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <noscript>
+        <p>
+          Ürünü görmek ve sepete eklemek için tarayıcınızda JavaScript'in açık
+          olması gerekiyor.
+        </p>
+      </noscript>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        © 2026 Pamuk · Bu site bir front-end projesidir, gerçek satış yapılmaz.
+      </div>
+    </footer>
+    <dialog class="cart-panel" aria-labelledby="cart-title">
+      <div class="cart-panel__inner">
+        <header class="cart-panel__header">
+          <h2 id="cart-title" class="cart-panel__title">Sepetim</h2>
+          <button
+            type="button"
+            class="cart-panel__close"
+            aria-label="Sepeti kapat"
+          >
+            ✕
+          </button>
+        </header>
+        <ul class="cart-list"></ul>
+        <div class="cart-empty" hidden>
+          <p>Sepetin şu an boş.</p>
+          <button type="button" class="btn cart-empty__btn">
+            Alışverişe başla
+          </button>
+        </div>
+        <div class="cart-panel__footer" hidden>
+          <p class="cart-shipping"></p>
+          <div class="cart-shipping__bar" aria-hidden="true">
+            <span class="cart-shipping__fill"></span>
+          </div>
+          <dl class="cart-summary">
+            <div class="cart-summary__row">
+              <dt>Ara toplam</dt>
+              <dd class="cart-summary__subtotal"></dd>
+            </div>
+            <div class="cart-summary__row">
+              <dt>Kargo</dt>
+              <dd class="cart-summary__shipping"></dd>
+            </div>
+            <div class="cart-summary__row cart-summary__row--total">
+              <dt>Toplam</dt>
+              <dd class="cart-summary__total"></dd>
+            </div>
+          </dl>
+          <a href="odeme.html" class="btn cart-panel__checkout">Ödemeye geç</a>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
