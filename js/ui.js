@@ -28,7 +28,7 @@ function createBadges(product) {
   return badges.join("");
 }
 
-function createPrice(product) {
+export function createPrice(product) {
   const oldPrice =
     product.oldPrice === null
       ? ""
@@ -69,4 +69,14 @@ export function createProductCard(product) {
       </div>
     </article>
   `;
+}
+
+export function showAdded(button, product) {
+  button.textContent = "Eklendi ✓";
+  document.querySelector("#cart-announcer").textContent =
+    `${product.name} sepete eklendi.`;
+
+  setTimeout(() => {
+    button.textContent = "Sepete ekle";
+  }, 1500);
 }
