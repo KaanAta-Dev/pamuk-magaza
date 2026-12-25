@@ -1,1 +1,147 @@
 /*===== Ürün detay sayfası stilleri =====*/
+
+/*===== Sayfa =====*/
+
+.product-page {
+  padding-block: 2rem;
+}
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 1rem;
+}
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/*===== Ürün düzeni =====*/
+
+.product {
+  display: grid;
+  gap: 2rem;
+}
+@media (min-width: 768px) {
+  .product {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+  }
+}
+.product__image {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius);
+  background-color: var(--color-sand);
+}
+
+/*===== Ürün bilgisi =====*/
+
+.product__info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.product__meta {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+.product__title {
+  font-size: clamp(1.75rem, 1.3rem + 2vw, 2.5rem);
+}
+.product__price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 1.375rem;
+}
+.product__price .price--old {
+  font-size: 1rem;
+}
+.product__description {
+  color: var(--color-text-muted);
+  max-width: 36rem;
+}
+.product__add {
+  width: 100%;
+  min-height: 3.25rem;
+  font-size: 1.0625rem;
+}
+.product__error {
+  color: #b42318;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.product__error:empty {
+  display: none;
+}
+
+/*===== Beden seçici =====*/
+
+.size-picker {
+  border: none;
+}
+.size-picker__legend {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.size-picker__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.size-picker__input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.size-picker__label {
+  display: grid;
+  place-items: center;
+  min-width: 3rem;
+  height: 3rem;
+  padding-inline: 0.75rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+.size-picker__label:hover {
+  border-color: var(--color-text);
+}
+.size-picker__input:checked + .size-picker__label {
+  background-color: var(--color-text);
+  border-color: var(--color-text);
+  color: #ffffff;
+}
+.size-picker__input:focus-visible + .size-picker__label {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/*===== Özellikler =====*/
+
+.product__subtitle {
+  font-size: 1.125rem;
+  margin-top: 1rem;
+}
+.product__details {
+  padding-left: 1.25rem;
+  color: var(--color-text-muted);
+  display: grid;
+  gap: 0.25rem;
+}
